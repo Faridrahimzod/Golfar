@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d03f76134d8b634d8b93f98f712daa9, type: 3}
+  m_Name: LD_09
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDefinition
+  id: 
+  sceneName: Gameplay
+  displayName: 9
+  par: 3
+  preview: {fileID: 0}
+  levelPrefab: {fileID: 0}
