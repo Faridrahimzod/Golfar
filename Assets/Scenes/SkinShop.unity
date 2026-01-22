@@ -146,14 +146,14 @@ RectTransform:
   m_GameObject: {fileID: 488234364}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.4511882, y: 0.6718464, z: 0.6718464}
+  m_LocalScale: {x: 3.9924464, y: 1.5006535, z: 1.5006535}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1290669929}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -9, y: 195}
+  m_AnchoredPosition: {x: -9, y: 444}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &488234366
@@ -494,12 +494,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -926,7 +926,7 @@ RectTransform:
   m_GameObject: {fileID: 1444740456}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2.2517166, y: 2.1547527, z: 2.1547527}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 834436743}
@@ -935,7 +935,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000030518, y: 196.15991}
+  m_AnchoredPosition: {x: 19.533, y: 431}
   m_SizeDelta: {x: 854, y: 87.8862}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1528269323
@@ -1189,8 +1189,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -44.045}
-  m_SizeDelta: {x: 0, y: -87.677}
+  m_AnchoredPosition: {x: 0, y: -49.644974}
+  m_SizeDelta: {x: -180, y: -279.28995}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1830638796
 MonoBehaviour:

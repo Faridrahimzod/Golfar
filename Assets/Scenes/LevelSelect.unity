@@ -295,7 +295,7 @@ RectTransform:
   m_GameObject: {fileID: 10796984}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.8909, y: 1.8909, z: 1.8909}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 24759205}
@@ -303,7 +303,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -342.1757, y: 185.45}
+  m_AnchoredPosition: {x: -809, y: 465}
   m_SizeDelta: {x: 138.5684, y: 81.103}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &10796986
@@ -788,8 +788,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -1.2670898, y: -13.257095}
-  m_SizeDelta: {x: -147.9844, y: -181.3047}
+  m_AnchoredPosition: {x: 3.3156738, y: -68.318}
+  m_SizeDelta: {x: -157.15, y: -316.783}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &327581725
 MonoBehaviour:
@@ -1028,14 +1028,14 @@ RectTransform:
   m_GameObject: {fileID: 604153987}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.6545117, y: 1.6545117, z: 1.6545117}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2023709135}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 26, y: 152}
+  m_AnchoredPosition: {x: 26, y: 349}
   m_SizeDelta: {x: 369.8047, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &604153989
@@ -1787,14 +1787,14 @@ RectTransform:
   m_GameObject: {fileID: 1582561734}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.5840927, y: 0.61223364, z: 1.3027079}
+  m_LocalScale: {x: 3.0514379, y: 1.1793457, z: 2.5094063}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2023709135}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 202}
+  m_AnchoredPosition: {x: 0, y: 449}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1582561736
@@ -2031,12 +2031,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
