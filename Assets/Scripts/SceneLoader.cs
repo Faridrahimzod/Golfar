@@ -43,6 +43,13 @@ public class SceneLoader : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
+    public void LoadSkinShop()
+    {
+        ResetTime();
+        SceneManager.LoadScene("SkinShop");
+    }
+
+
     public void QuitGame()
     {
         ResetTime();

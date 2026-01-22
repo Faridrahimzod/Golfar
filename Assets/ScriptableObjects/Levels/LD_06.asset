@@ -15,6 +15,6 @@ MonoBehaviour:
   id: 
   sceneName: Gameplay
   displayName: 6
-  par: 3
+  par: 2
   preview: {fileID: 0}
-  levelPrefab: {fileID: 0}
+  levelPrefab: {fileID: 6527734082265470620, guid: 2762e44121819084394c3363096b38cf, type: 3}

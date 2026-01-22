@@ -6,6 +6,7 @@ public class LevelButtonUI : MonoBehaviour
 {
     [SerializeField] private Button button;
     [SerializeField] private TMP_Text titleText;
+    [SerializeField] private TMP_Text parText;
     [SerializeField] private TMP_Text recordText;
     [SerializeField] private GameObject lockedOverlay;
 
@@ -21,9 +22,16 @@ public class LevelButtonUI : MonoBehaviour
         bool ready = def != null && def.levelPrefab != null;
         _canPlay = unlocked && ready;
 
-        // Заголовок для grid
+        // Номер уровня
         if (titleText != null)
             titleText.text = (levelIndex + 1).ToString();
+
+        // Par / нужные удары
+        if (parText != null)
+        {
+            int par = def != null ? def.par : 0;
+            parText.text = par > 0 ? $"Удары: {par}" : "Удары: -";
+        }
 
         // Рекорд
         if (recordText != null)
@@ -32,7 +40,7 @@ public class LevelButtonUI : MonoBehaviour
             recordText.text = best > 0 ? $"Рекорд: {best}" : "Рекорд: -";
         }
 
-        // Оверлей показываем если уровень нельзя запускать (locked или не готов)
+        // Заблокирован/неготов
         if (lockedOverlay != null)
             lockedOverlay.SetActive(!_canPlay);
 

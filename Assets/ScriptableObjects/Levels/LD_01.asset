@@ -17,4 +17,4 @@ MonoBehaviour:
   displayName: 1
   par: 1
   preview: {fileID: 0}
-  levelPrefab: {fileID: 6527734082265470620, guid: 6f1e26400fa1763408f5eec0dac80d8d, type: 3}
+  levelPrefab: {fileID: 6527734082265470620, guid: b3a6c250a4a40de4cb0165d76d69962c, type: 3}
